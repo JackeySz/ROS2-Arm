@@ -1,0 +1,10 @@
+<library path="dmarm_controller">
+    <class name="dmarm_controller/DmarmInterface"
+           type="dmarm_controller::DmarmInterface"
+           base_class_type="hardware_interface::SystemInterface">
+        <description>
+            Dmarm Handware Interface
+        </description>
+
+    </class>
+</library>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot name ="dmarm">
+
+    <group name="arm">
+        <joint name="virtual_joint"/>
+        <joint name="Joint1" />
+        <joint name="Joint2" />
+        <joint name="Joint3" />
+        <joint name="Joint4" />
+        <joint name="Joint5" />
+        <joint name="Joint6" />
+
+    </group>
+
+    <group_state name="home" group="arm">
+        <joint name="Joint1" value="0"/>
+        <joint name="Joint2" value="0.01"/>
+        <joint name="Joint3" value="-0.01"/>
+        <joint name="Joint4" value="0.01"/>
+        <joint name="Joint5" value="0.01"/>
+        <joint name="Joint6" value="0"/>
+    </group_state>
+
+    <disable_collision link1="base_link" link2="Link1" reason="Adjacent"/>
+    <disable_collision link1="Link1" link2="Link2" reason="Adjacent"/>
+    <disable_collision link1="Link2" link2="Link3" reason="Adjacent"/>
+    <disable_collision link1="Link3" link2="Link4" reason="Adjacent"/>
+    <disable_collision link1="Link4" link2="Link5" reason="Adjacent"/>
+    <disable_collision link1="Link5" link2="Link6" reason="Adjacent"/>
+    <disable_collision link1="Link4" link2="Link6" reason="Never"/>
+
+</robot>
