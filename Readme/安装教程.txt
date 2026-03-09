@@ -1,0 +1,4 @@
+1.Install Vscode from offcial website
+2.Install ROS C/C++ XML python Cmake Cmake Tools
+3.Install a good terminal: $sudo apt-get install terminator
+4.We want to install ROS jazzy version to adapt Ubuntu24-04
